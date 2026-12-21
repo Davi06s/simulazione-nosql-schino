@@ -1,0 +1,27 @@
+{
+  "name": "simulazione-nosql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simulazione esame MongoDB: query, aggregazioni e driver Node/TypeScript",
+  "scripts": {
+    "seed": "tsx src/seed.ts",
+    "part3": "tsx src/part3.ts",
+    "typecheck": "tsc --noEmit",
+    "generate-data": "tsx scripts/generate-data.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

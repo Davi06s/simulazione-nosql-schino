@@ -1,0 +1,719 @@
+[
+  {
+    "_id": "C001",
+    "name": "Paolo Marino",
+    "email": "paolo.marino1@example.com",
+    "age": 70,
+    "tier": "silver",
+    "address": {
+      "city": "Genova",
+      "region": "Liguria"
+    },
+    "interests": [
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-09-17T00:00:00.000Z"
+    },
+    "phone": "+39 339 760952"
+  },
+  {
+    "_id": "C002",
+    "name": "Marco Ferrari",
+    "email": "marco.ferrari2@example.com",
+    "age": 67,
+    "tier": "gold",
+    "address": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna"
+    },
+    "interests": [
+      "sport",
+      "musica",
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-11-26T00:00:00.000Z"
+    },
+    "phone": "+39 323 858216"
+  },
+  {
+    "_id": "C003",
+    "name": "Sara Conti",
+    "email": "sara.conti3@example.com",
+    "age": 28,
+    "tier": "gold",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "casa",
+      "viaggi"
+    ],
+    "registeredAt": {
+      "$date": "2021-07-13T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C004",
+    "name": "Alessia Colombo",
+    "email": "alessia.colombo4@example.com",
+    "age": 20,
+    "tier": "silver",
+    "address": {
+      "city": "Palermo",
+      "region": "Sicilia"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-03-12T00:00:00.000Z"
+    },
+    "phone": "+39 314 712815"
+  },
+  {
+    "_id": "C005",
+    "name": "Martina Gallo",
+    "email": "martina.gallo5@example.com",
+    "age": 53,
+    "tier": "silver",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "viaggi"
+    ],
+    "registeredAt": {
+      "$date": "2021-02-01T00:00:00.000Z"
+    },
+    "phone": "+39 343 483363"
+  },
+  {
+    "_id": "C006",
+    "name": "Laura Costa",
+    "email": "laura.costa6@example.com",
+    "age": 30,
+    "tier": "bronze",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "libri",
+      "casa"
+    ],
+    "registeredAt": {
+      "$date": "2021-05-26T00:00:00.000Z"
+    },
+    "phone": "+39 322 904093"
+  },
+  {
+    "_id": "C007",
+    "name": "Marco Rossi",
+    "email": "marco.rossi7@example.com",
+    "age": 25,
+    "tier": "gold",
+    "address": {
+      "city": "Milano",
+      "region": "Lombardia"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-10-26T00:00:00.000Z"
+    },
+    "phone": "+39 373 469823"
+  },
+  {
+    "_id": "C008",
+    "name": "Valentina Gallo",
+    "email": "valentina.gallo8@example.com",
+    "age": 41,
+    "tier": "bronze",
+    "address": {
+      "city": "Milano",
+      "region": "Lombardia"
+    },
+    "interests": [
+      "viaggi",
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-08-03T00:00:00.000Z"
+    },
+    "phone": "+39 391 900594"
+  },
+  {
+    "_id": "C009",
+    "name": "Francesca Verdi",
+    "email": "francesca.verdi9@example.com",
+    "age": 69,
+    "tier": "silver",
+    "address": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna"
+    },
+    "interests": [
+      "viaggi"
+    ],
+    "registeredAt": {
+      "$date": "2021-03-03T00:00:00.000Z"
+    },
+    "phone": "+39 354 559909"
+  },
+  {
+    "_id": "C010",
+    "name": "Chiara De Luca",
+    "email": "chiara.deluca10@example.com",
+    "age": 24,
+    "tier": "gold",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "casa",
+      "viaggi",
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-05-21T00:00:00.000Z"
+    },
+    "phone": "+39 360 939877"
+  },
+  {
+    "_id": "C011",
+    "name": "Simone Ferrari",
+    "email": "simone.ferrari11@example.com",
+    "age": 47,
+    "tier": "silver",
+    "address": {
+      "city": "Torino",
+      "region": "Piemonte"
+    },
+    "interests": [
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-09-15T00:00:00.000Z"
+    },
+    "phone": "+39 393 282387"
+  },
+  {
+    "_id": "C012",
+    "name": "Francesca Gallo",
+    "email": "francesca.gallo12@example.com",
+    "age": 19,
+    "tier": "gold",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-08-19T00:00:00.000Z"
+    },
+    "phone": "+39 358 245355"
+  },
+  {
+    "_id": "C013",
+    "name": "Laura Ferrari",
+    "email": "laura.ferrari13@example.com",
+    "age": 32,
+    "tier": "bronze",
+    "address": {
+      "city": "Roma",
+      "region": "Lazio"
+    },
+    "interests": [
+      "viaggi",
+      "musica"
+    ],
+    "registeredAt": {
+      "$date": "2021-05-02T00:00:00.000Z"
+    },
+    "phone": "+39 388 701540"
+  },
+  {
+    "_id": "C014",
+    "name": "Chiara Gallo",
+    "email": "chiara.gallo14@example.com",
+    "age": 70,
+    "tier": "bronze",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "casa",
+      "tech",
+      "viaggi"
+    ],
+    "registeredAt": {
+      "$date": "2021-11-08T00:00:00.000Z"
+    },
+    "phone": "+39 364 155479"
+  },
+  {
+    "_id": "C015",
+    "name": "Andrea Romano",
+    "email": "andrea.romano15@example.com",
+    "age": 53,
+    "tier": "gold",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-02-08T00:00:00.000Z"
+    },
+    "phone": "+39 349 394654"
+  },
+  {
+    "_id": "C016",
+    "name": "Luca Greco",
+    "email": "luca.greco16@example.com",
+    "age": 58,
+    "tier": "silver",
+    "address": {
+      "city": "Milano",
+      "region": "Lombardia"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-07-28T00:00:00.000Z"
+    },
+    "phone": "+39 322 945273"
+  },
+  {
+    "_id": "C017",
+    "name": "Giorgio Costa",
+    "email": "giorgio.costa17@example.com",
+    "age": 61,
+    "tier": "bronze",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-12-06T00:00:00.000Z"
+    },
+    "phone": "+39 340 922542"
+  },
+  {
+    "_id": "C018",
+    "name": "Luca Bruno",
+    "email": "luca.bruno18@example.com",
+    "age": 52,
+    "tier": "gold",
+    "address": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna"
+    },
+    "interests": [
+      "casa"
+    ],
+    "registeredAt": {
+      "$date": "2021-10-20T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C019",
+    "name": "Giulia Conti",
+    "email": "giulia.conti19@example.com",
+    "age": 36,
+    "tier": "gold",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "musica",
+      "libri",
+      "viaggi"
+    ],
+    "registeredAt": {
+      "$date": "2021-10-17T00:00:00.000Z"
+    },
+    "phone": "+39 380 257865"
+  },
+  {
+    "_id": "C020",
+    "name": "Simone Bruno",
+    "email": "simone.bruno20@example.com",
+    "age": 37,
+    "tier": "bronze",
+    "address": {
+      "city": "Genova",
+      "region": "Liguria"
+    },
+    "interests": [
+      "musica"
+    ],
+    "registeredAt": {
+      "$date": "2021-06-25T00:00:00.000Z"
+    },
+    "phone": "+39 380 414092"
+  },
+  {
+    "_id": "C021",
+    "name": "Silvia Romano",
+    "email": "silvia.romano21@example.com",
+    "age": 30,
+    "tier": "bronze",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-03-04T00:00:00.000Z"
+    },
+    "phone": "+39 368 132715"
+  },
+  {
+    "_id": "C022",
+    "name": "Sara Verdi",
+    "email": "sara.verdi22@example.com",
+    "age": 65,
+    "tier": "gold",
+    "address": {
+      "city": "Roma",
+      "region": "Lazio"
+    },
+    "interests": [
+      "viaggi",
+      "casa"
+    ],
+    "registeredAt": {
+      "$date": "2021-07-26T00:00:00.000Z"
+    },
+    "phone": "+39 391 578168"
+  },
+  {
+    "_id": "C023",
+    "name": "Valentina Colombo",
+    "email": "valentina.colombo23@example.com",
+    "age": 47,
+    "tier": "bronze",
+    "address": {
+      "city": "Torino",
+      "region": "Piemonte"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-05-07T00:00:00.000Z"
+    },
+    "phone": "+39 392 545427"
+  },
+  {
+    "_id": "C024",
+    "name": "Davide Esposito",
+    "email": "davide.esposito24@example.com",
+    "age": 23,
+    "tier": "silver",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-11-12T00:00:00.000Z"
+    },
+    "phone": "+39 342 689111"
+  },
+  {
+    "_id": "C025",
+    "name": "Simone De Luca",
+    "email": "simone.deluca25@example.com",
+    "age": 65,
+    "tier": "silver",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "tech",
+      "musica"
+    ],
+    "registeredAt": {
+      "$date": "2021-03-09T00:00:00.000Z"
+    },
+    "phone": "+39 339 780942"
+  },
+  {
+    "_id": "C026",
+    "name": "Francesca Ferrari",
+    "email": "francesca.ferrari26@example.com",
+    "age": 56,
+    "tier": "gold",
+    "address": {
+      "city": "Palermo",
+      "region": "Sicilia"
+    },
+    "interests": [
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-03-27T00:00:00.000Z"
+    },
+    "phone": "+39 318 320622"
+  },
+  {
+    "_id": "C027",
+    "name": "Alessia Colombo",
+    "email": "alessia.colombo27@example.com",
+    "age": 41,
+    "tier": "bronze",
+    "address": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna"
+    },
+    "interests": [
+      "musica",
+      "casa",
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-10-05T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C028",
+    "name": "Francesca Esposito",
+    "email": "francesca.esposito28@example.com",
+    "age": 58,
+    "tier": "silver",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "casa",
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-03-07T00:00:00.000Z"
+    },
+    "phone": "+39 375 749643"
+  },
+  {
+    "_id": "C029",
+    "name": "Alessia Conti",
+    "email": "alessia.conti29@example.com",
+    "age": 37,
+    "tier": "silver",
+    "address": {
+      "city": "Torino",
+      "region": "Piemonte"
+    },
+    "interests": [
+      "tech",
+      "casa"
+    ],
+    "registeredAt": {
+      "$date": "2021-04-03T00:00:00.000Z"
+    },
+    "phone": "+39 335 104971"
+  },
+  {
+    "_id": "C030",
+    "name": "Davide Bianchi",
+    "email": "davide.bianchi30@example.com",
+    "age": 33,
+    "tier": "silver",
+    "address": {
+      "city": "Roma",
+      "region": "Lazio"
+    },
+    "interests": [
+      "musica",
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-06-13T00:00:00.000Z"
+    },
+    "phone": "+39 393 412565"
+  },
+  {
+    "_id": "C031",
+    "name": "Chiara De Luca",
+    "email": "chiara.deluca31@example.com",
+    "age": 40,
+    "tier": "silver",
+    "address": {
+      "city": "Palermo",
+      "region": "Sicilia"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-06-09T00:00:00.000Z"
+    },
+    "phone": "+39 393 555464"
+  },
+  {
+    "_id": "C032",
+    "name": "Matteo De Luca",
+    "email": "matteo.deluca32@example.com",
+    "age": 32,
+    "tier": "silver",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "viaggi",
+      "musica",
+      "casa"
+    ],
+    "registeredAt": {
+      "$date": "2021-05-16T00:00:00.000Z"
+    },
+    "phone": "+39 388 186047"
+  },
+  {
+    "_id": "C033",
+    "name": "Francesca Romano",
+    "email": "francesca.romano33@example.com",
+    "age": 57,
+    "tier": "bronze",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "casa",
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-10-10T00:00:00.000Z"
+    },
+    "phone": "+39 350 581883"
+  },
+  {
+    "_id": "C034",
+    "name": "Elena Esposito",
+    "email": "elena.esposito34@example.com",
+    "age": 29,
+    "tier": "bronze",
+    "address": {
+      "city": "Milano",
+      "region": "Lombardia"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-06-22T00:00:00.000Z"
+    },
+    "phone": "+39 385 351089"
+  },
+  {
+    "_id": "C035",
+    "name": "Elena Esposito",
+    "email": "elena.esposito35@example.com",
+    "age": 56,
+    "tier": "silver",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "sport",
+      "musica",
+      "libri"
+    ],
+    "registeredAt": {
+      "$date": "2021-12-09T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C036",
+    "name": "Andrea Marino",
+    "email": "andrea.marino36@example.com",
+    "age": 27,
+    "tier": "bronze",
+    "address": {
+      "city": "Roma",
+      "region": "Lazio"
+    },
+    "interests": [
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-11-15T00:00:00.000Z"
+    },
+    "phone": "+39 396 888986"
+  },
+  {
+    "_id": "C037",
+    "name": "Marco Colombo",
+    "email": "marco.colombo37@example.com",
+    "age": 70,
+    "tier": "gold",
+    "address": {
+      "city": "Firenze",
+      "region": "Toscana"
+    },
+    "interests": [
+      "libri",
+      "musica"
+    ],
+    "registeredAt": {
+      "$date": "2021-02-01T00:00:00.000Z"
+    },
+    "phone": "+39 324 805342"
+  },
+  {
+    "_id": "C038",
+    "name": "Laura Esposito",
+    "email": "laura.esposito38@example.com",
+    "age": 54,
+    "tier": "bronze",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [],
+    "registeredAt": {
+      "$date": "2021-08-24T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C039",
+    "name": "Andrea De Luca",
+    "email": "andrea.deluca39@example.com",
+    "age": 63,
+    "tier": "bronze",
+    "address": {
+      "city": "Napoli",
+      "region": "Campania"
+    },
+    "interests": [
+      "sport"
+    ],
+    "registeredAt": {
+      "$date": "2021-11-05T00:00:00.000Z"
+    }
+  },
+  {
+    "_id": "C040",
+    "name": "Andrea Verdi",
+    "email": "andrea.verdi40@example.com",
+    "age": 47,
+    "tier": "silver",
+    "address": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna"
+    },
+    "interests": [
+      "musica"
+    ],
+    "registeredAt": {
+      "$date": "2021-06-17T00:00:00.000Z"
+    },
+    "phone": "+39 328 652365"
+  }
+]
