@@ -1,6 +1,6 @@
 # Simulazione esame MongoDB
 
-**Durata consigliata:** 2 ore · **Punteggio totale:** 100 (sufficienza: 60)
+**Durata:** 2 ore e mezza · **Punteggio totale:** 100 (sufficienza: 60)
 **Strumenti consentiti:** Compass, documentazione ufficiale MongoDB, appunti.
 
 ## Scenario
