@@ -34,7 +34,7 @@ Categorie: elettronica, libri, casa, sport, abbigliamento.
 
 ## Preparazione
 
-Segui il [README](README.md) per avviare Mongo e caricare i dati (da Compass o con `npm run seed`).
+Segui il [README](README.md) per avviare Mongo e caricare i dati (da Compass o con `pnpm seed`).
 Verifica di avere `customers: 40`, `products: 40`, `orders: 150`.
 
 ## Consegna
@@ -76,11 +76,11 @@ Da svolgere in Compass (tab *Aggregations*). Riporta la pipeline completa in `ri
 
 Apri `src/part3.ts` e implementa le sei funzioni indicate (3.1 – 3.6, punteggio indicato nei commenti).
 La connessione e le collezioni tipizzate sono già fornite da `connect()` in `src/db.ts`.
-Esegui con `npm run part3`: ogni funzione viene chiamata e il risultato stampato.
+Esegui con `pnpm part3`: ogni funzione viene chiamata e il risultato stampato.
 
 Requisiti: nessun filtraggio lato JavaScript quando può essere fatto da MongoDB; usa il metodo più appropriato (`find`, `insertOne`, `updateOne` con operatori, `deleteMany`, `aggregate`).
 
-> Nota: le funzioni 3.2, 3.3 e 3.4 modificano i dati. Per ripristinarli: `npm run seed`.
+> Nota: le funzioni 3.2, 3.3 e 3.4 modificano i dati. Per ripristinarli: `pnpm seed`.
 
 ## Criteri di valutazione
 

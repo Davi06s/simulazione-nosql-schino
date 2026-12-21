@@ -1,6 +1,6 @@
 // PARTE 3 - Driver Node/TypeScript
 // Completa le funzioni sostituendo i `throw new Error("TODO")`.
-// Esecuzione: npm run part3
+// Esecuzione: pnpm part3
 import { connect, client } from "./db.js";
 
 type Db = Awaited<ReturnType<typeof connect>>;
