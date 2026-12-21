@@ -1,0 +1,3757 @@
+[
+  {
+    "_id": "O0001",
+    "customerId": "C035",
+    "orderDate": {
+      "$date": "2023-07-15T11:24:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 3,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P023",
+        "qty": 1,
+        "unitPrice": 99
+      }
+    ],
+    "total": 1896
+  },
+  {
+    "_id": "O0002",
+    "customerId": "C021",
+    "orderDate": {
+      "$date": "2023-09-14T11:39:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P011",
+        "qty": 1,
+        "unitPrice": 14
+      },
+      {
+        "productId": "P023",
+        "qty": 2,
+        "unitPrice": 99
+      }
+    ],
+    "total": 212
+  },
+  {
+    "_id": "O0003",
+    "customerId": "C034",
+    "orderDate": {
+      "$date": "2023-01-21T10:40:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P023",
+        "qty": 2,
+        "unitPrice": 99
+      }
+    ],
+    "total": 198
+  },
+  {
+    "_id": "O0004",
+    "customerId": "C031",
+    "orderDate": {
+      "$date": "2023-07-27T15:29:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 2,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P018",
+        "qty": 2,
+        "unitPrice": 119
+      },
+      {
+        "productId": "P005",
+        "qty": 3,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P009",
+        "qty": 2,
+        "unitPrice": 149
+      }
+    ],
+    "total": 1621
+  },
+  {
+    "_id": "O0005",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2023-05-10T12:20:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 2,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P019",
+        "qty": 3,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P030",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P008",
+        "qty": 2,
+        "unitPrice": 35
+      }
+    ],
+    "total": 895
+  },
+  {
+    "_id": "O0006",
+    "customerId": "C020",
+    "orderDate": {
+      "$date": "2023-06-26T09:22:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P001",
+        "qty": 1,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P006",
+        "qty": 1,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      }
+    ],
+    "total": 995
+  },
+  {
+    "_id": "O0007",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2023-12-16T13:19:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P017",
+        "qty": 2,
+        "unitPrice": 34
+      },
+      {
+        "productId": "P036",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P033",
+        "qty": 1,
+        "unitPrice": 15
+      },
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      }
+    ],
+    "total": 228
+  },
+  {
+    "_id": "O0008",
+    "customerId": "C018",
+    "orderDate": {
+      "$date": "2023-02-01T17:39:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 3,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P031",
+        "qty": 1,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P006",
+        "qty": 1,
+        "unitPrice": 49
+      }
+    ],
+    "total": 1173
+  },
+  {
+    "_id": "O0009",
+    "customerId": "C016",
+    "orderDate": {
+      "$date": "2023-05-20T08:40:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P011",
+        "qty": 2,
+        "unitPrice": 14
+      },
+      {
+        "productId": "P007",
+        "qty": 1,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P034",
+        "qty": 3,
+        "unitPrice": 55
+      }
+    ],
+    "total": 311
+  },
+  {
+    "_id": "O0010",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-03-12T08:45:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P038",
+        "qty": 1,
+        "unitPrice": 17
+      }
+    ],
+    "total": 164
+  },
+  {
+    "_id": "O0011",
+    "customerId": "C021",
+    "orderDate": {
+      "$date": "2023-11-02T17:11:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P024",
+        "qty": 3,
+        "unitPrice": 59
+      }
+    ],
+    "total": 177
+  },
+  {
+    "_id": "O0012",
+    "customerId": "C032",
+    "orderDate": {
+      "$date": "2023-02-20T19:00:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 1,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P038",
+        "qty": 1,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P025",
+        "qty": 2,
+        "unitPrice": 84
+      }
+    ],
+    "total": 519
+  },
+  {
+    "_id": "O0013",
+    "customerId": "C002",
+    "orderDate": {
+      "$date": "2023-08-06T10:42:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 2,
+        "unitPrice": 35
+      },
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P016",
+        "qty": 2,
+        "unitPrice": 19
+      },
+      {
+        "productId": "P026",
+        "qty": 1,
+        "unitPrice": 109
+      }
+    ],
+    "total": 335
+  },
+  {
+    "_id": "O0014",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2023-03-03T10:42:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P023",
+        "qty": 3,
+        "unitPrice": 99
+      }
+    ],
+    "total": 297
+  },
+  {
+    "_id": "O0015",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-09-24T10:23:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P032",
+        "qty": 3,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P009",
+        "qty": 3,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P022",
+        "qty": 1,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P015",
+        "qty": 3,
+        "unitPrice": 24
+      }
+    ],
+    "total": 662
+  },
+  {
+    "_id": "O0016",
+    "customerId": "C027",
+    "orderDate": {
+      "$date": "2023-01-28T17:01:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P018",
+        "qty": 3,
+        "unitPrice": 119
+      },
+      {
+        "productId": "P035",
+        "qty": 3,
+        "unitPrice": 129
+      },
+      {
+        "productId": "P026",
+        "qty": 1,
+        "unitPrice": 109
+      }
+    ],
+    "total": 853
+  },
+  {
+    "_id": "O0017",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-07-04T19:02:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P005",
+        "qty": 2,
+        "unitPrice": 229
+      }
+    ],
+    "total": 458
+  },
+  {
+    "_id": "O0018",
+    "customerId": "C027",
+    "orderDate": {
+      "$date": "2023-07-14T09:58:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P040",
+        "qty": 1,
+        "unitPrice": 49
+      }
+    ],
+    "total": 139
+  },
+  {
+    "_id": "O0019",
+    "customerId": "C023",
+    "orderDate": {
+      "$date": "2023-05-21T19:39:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P014",
+        "qty": 1,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      }
+    ],
+    "total": 147
+  },
+  {
+    "_id": "O0020",
+    "customerId": "C032",
+    "orderDate": {
+      "$date": "2023-01-21T09:22:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P018",
+        "qty": 2,
+        "unitPrice": 119
+      },
+      {
+        "productId": "P014",
+        "qty": 2,
+        "unitPrice": 29
+      }
+    ],
+    "total": 296
+  },
+  {
+    "_id": "O0021",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-01-25T17:54:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P010",
+        "qty": 2,
+        "unitPrice": 329
+      },
+      {
+        "productId": "P007",
+        "qty": 2,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P029",
+        "qty": 1,
+        "unitPrice": 27
+      }
+    ],
+    "total": 912
+  },
+  {
+    "_id": "O0022",
+    "customerId": "C012",
+    "orderDate": {
+      "$date": "2023-11-17T20:44:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P001",
+        "qty": 3,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P002",
+        "qty": 1,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P013",
+        "qty": 2,
+        "unitPrice": 38
+      }
+    ],
+    "total": 3072
+  },
+  {
+    "_id": "O0023",
+    "customerId": "C028",
+    "orderDate": {
+      "$date": "2023-09-09T18:13:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P012",
+        "qty": 1,
+        "unitPrice": 42
+      }
+    ],
+    "total": 121
+  },
+  {
+    "_id": "O0024",
+    "customerId": "C029",
+    "orderDate": {
+      "$date": "2023-02-27T17:04:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P013",
+        "qty": 3,
+        "unitPrice": 38
+      },
+      {
+        "productId": "P023",
+        "qty": 3,
+        "unitPrice": 99
+      },
+      {
+        "productId": "P025",
+        "qty": 3,
+        "unitPrice": 84
+      }
+    ],
+    "total": 663
+  },
+  {
+    "_id": "O0025",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-08-11T15:21:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P020",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P023",
+        "qty": 2,
+        "unitPrice": 99
+      }
+    ],
+    "total": 285
+  },
+  {
+    "_id": "O0026",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2023-06-06T14:21:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      }
+    ],
+    "total": 1198
+  },
+  {
+    "_id": "O0027",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-01-06T17:51:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P010",
+        "qty": 3,
+        "unitPrice": 329
+      },
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      }
+    ],
+    "total": 1136
+  },
+  {
+    "_id": "O0028",
+    "customerId": "C036",
+    "orderDate": {
+      "$date": "2023-09-25T08:54:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P007",
+        "qty": 2,
+        "unitPrice": 39
+      }
+    ],
+    "total": 78
+  },
+  {
+    "_id": "O0029",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-01-04T16:59:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P015",
+        "qty": 1,
+        "unitPrice": 24
+      },
+      {
+        "productId": "P004",
+        "qty": 2,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P031",
+        "qty": 3,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P021",
+        "qty": 1,
+        "unitPrice": 25
+      }
+    ],
+    "total": 1254
+  },
+  {
+    "_id": "O0030",
+    "customerId": "C029",
+    "orderDate": {
+      "$date": "2023-06-08T10:34:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P009",
+        "qty": 3,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P020",
+        "qty": 1,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P010",
+        "qty": 1,
+        "unitPrice": 329
+      }
+    ],
+    "total": 805
+  },
+  {
+    "_id": "O0031",
+    "customerId": "C028",
+    "orderDate": {
+      "$date": "2023-12-23T19:54:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 1,
+        "unitPrice": 22
+      },
+      {
+        "productId": "P030",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P032",
+        "qty": 1,
+        "unitPrice": 18
+      }
+    ],
+    "total": 130
+  },
+  {
+    "_id": "O0032",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2023-07-17T17:57:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P006",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P021",
+        "qty": 1,
+        "unitPrice": 25
+      },
+      {
+        "productId": "P037",
+        "qty": 2,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      }
+    ],
+    "total": 364
+  },
+  {
+    "_id": "O0033",
+    "customerId": "C016",
+    "orderDate": {
+      "$date": "2023-07-14T09:18:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 3,
+        "unitPrice": 69
+      }
+    ],
+    "total": 207
+  },
+  {
+    "_id": "O0034",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-09-16T18:33:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P004",
+        "qty": 3,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P006",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      }
+    ],
+    "total": 418
+  },
+  {
+    "_id": "O0035",
+    "customerId": "C016",
+    "orderDate": {
+      "$date": "2023-03-17T11:59:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P015",
+        "qty": 1,
+        "unitPrice": 24
+      },
+      {
+        "productId": "P014",
+        "qty": 2,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P026",
+        "qty": 1,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P027",
+        "qty": 1,
+        "unitPrice": 69
+      }
+    ],
+    "total": 260
+  },
+  {
+    "_id": "O0036",
+    "customerId": "C028",
+    "orderDate": {
+      "$date": "2023-02-22T18:01:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P004",
+        "qty": 1,
+        "unitPrice": 79
+      }
+    ],
+    "total": 79
+  },
+  {
+    "_id": "O0037",
+    "customerId": "C031",
+    "orderDate": {
+      "$date": "2023-09-14T10:19:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P032",
+        "qty": 3,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P023",
+        "qty": 3,
+        "unitPrice": 99
+      }
+    ],
+    "total": 351
+  },
+  {
+    "_id": "O0038",
+    "customerId": "C037",
+    "orderDate": {
+      "$date": "2023-04-09T09:18:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P006",
+        "qty": 1,
+        "unitPrice": 49
+      }
+    ],
+    "total": 49
+  },
+  {
+    "_id": "O0039",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-02-22T13:11:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P020",
+        "qty": 1,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P010",
+        "qty": 2,
+        "unitPrice": 329
+      },
+      {
+        "productId": "P013",
+        "qty": 1,
+        "unitPrice": 38
+      }
+    ],
+    "total": 725
+  },
+  {
+    "_id": "O0040",
+    "customerId": "C018",
+    "orderDate": {
+      "$date": "2023-01-01T19:42:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 2,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P024",
+        "qty": 1,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P022",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P028",
+        "qty": 1,
+        "unitPrice": 22
+      }
+    ],
+    "total": 397
+  },
+  {
+    "_id": "O0041",
+    "customerId": "C029",
+    "orderDate": {
+      "$date": "2023-11-23T09:14:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P031",
+        "qty": 2,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P020",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P029",
+        "qty": 2,
+        "unitPrice": 27
+      }
+    ],
+    "total": 986
+  },
+  {
+    "_id": "O0042",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2023-01-05T17:10:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 3,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P026",
+        "qty": 2,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P032",
+        "qty": 2,
+        "unitPrice": 18
+      }
+    ],
+    "total": 317
+  },
+  {
+    "_id": "O0043",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-08-27T08:01:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P007",
+        "qty": 1,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P029",
+        "qty": 3,
+        "unitPrice": 27
+      },
+      {
+        "productId": "P023",
+        "qty": 3,
+        "unitPrice": 99
+      }
+    ],
+    "total": 417
+  },
+  {
+    "_id": "O0044",
+    "customerId": "C013",
+    "orderDate": {
+      "$date": "2023-01-13T10:55:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 3,
+        "unitPrice": 35
+      },
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P004",
+        "qty": 3,
+        "unitPrice": 79
+      }
+    ],
+    "total": 397
+  },
+  {
+    "_id": "O0045",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2023-05-18T11:58:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 2,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P015",
+        "qty": 1,
+        "unitPrice": 24
+      },
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P019",
+        "qty": 1,
+        "unitPrice": 199
+      }
+    ],
+    "total": 299
+  },
+  {
+    "_id": "O0046",
+    "customerId": "C036",
+    "orderDate": {
+      "$date": "2023-06-25T16:51:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P016",
+        "qty": 2,
+        "unitPrice": 19
+      }
+    ],
+    "total": 38
+  },
+  {
+    "_id": "O0047",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-12-15T14:55:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P035",
+        "qty": 2,
+        "unitPrice": 129
+      },
+      {
+        "productId": "P014",
+        "qty": 2,
+        "unitPrice": 29
+      }
+    ],
+    "total": 316
+  },
+  {
+    "_id": "O0048",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-10-03T08:12:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P032",
+        "qty": 1,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P007",
+        "qty": 1,
+        "unitPrice": 39
+      }
+    ],
+    "total": 57
+  },
+  {
+    "_id": "O0049",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-07-21T08:19:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P036",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P030",
+        "qty": 2,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P029",
+        "qty": 1,
+        "unitPrice": 27
+      }
+    ],
+    "total": 262
+  },
+  {
+    "_id": "O0050",
+    "customerId": "C038",
+    "orderDate": {
+      "$date": "2023-12-26T17:35:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      },
+      {
+        "productId": "P009",
+        "qty": 2,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P035",
+        "qty": 1,
+        "unitPrice": 129
+      }
+    ],
+    "total": 471
+  },
+  {
+    "_id": "O0051",
+    "customerId": "C027",
+    "orderDate": {
+      "$date": "2023-11-18T18:49:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P040",
+        "qty": 2,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P026",
+        "qty": 1,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P036",
+        "qty": 2,
+        "unitPrice": 45
+      }
+    ],
+    "total": 297
+  },
+  {
+    "_id": "O0052",
+    "customerId": "C036",
+    "orderDate": {
+      "$date": "2023-09-23T09:36:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P029",
+        "qty": 2,
+        "unitPrice": 27
+      },
+      {
+        "productId": "P040",
+        "qty": 2,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P024",
+        "qty": 1,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      }
+    ],
+    "total": 255
+  },
+  {
+    "_id": "O0053",
+    "customerId": "C035",
+    "orderDate": {
+      "$date": "2023-01-09T08:00:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "card",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P034",
+        "qty": 2,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P037",
+        "qty": 3,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P040",
+        "qty": 2,
+        "unitPrice": 49
+      }
+    ],
+    "total": 580
+  },
+  {
+    "_id": "O0054",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-05-22T16:18:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P017",
+        "qty": 2,
+        "unitPrice": 34
+      }
+    ],
+    "total": 68
+  },
+  {
+    "_id": "O0055",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-10-18T18:57:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      }
+    ],
+    "total": 44
+  },
+  {
+    "_id": "O0056",
+    "customerId": "C021",
+    "orderDate": {
+      "$date": "2023-11-21T10:44:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 2,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P011",
+        "qty": 2,
+        "unitPrice": 14
+      },
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P019",
+        "qty": 1,
+        "unitPrice": 199
+      }
+    ],
+    "total": 420
+  },
+  {
+    "_id": "O0057",
+    "customerId": "C014",
+    "orderDate": {
+      "$date": "2023-09-05T13:57:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P016",
+        "qty": 1,
+        "unitPrice": 19
+      }
+    ],
+    "total": 19
+  },
+  {
+    "_id": "O0058",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-05-10T09:59:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      }
+    ],
+    "total": 149
+  },
+  {
+    "_id": "O0059",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-11-17T08:05:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P029",
+        "qty": 3,
+        "unitPrice": 27
+      },
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P019",
+        "qty": 2,
+        "unitPrice": 199
+      }
+    ],
+    "total": 626
+  },
+  {
+    "_id": "O0060",
+    "customerId": "C026",
+    "orderDate": {
+      "$date": "2023-09-21T20:26:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P009",
+        "qty": 3,
+        "unitPrice": 149
+      }
+    ],
+    "total": 447
+  },
+  {
+    "_id": "O0061",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-01-20T16:17:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P011",
+        "qty": 3,
+        "unitPrice": 14
+      }
+    ],
+    "total": 42
+  },
+  {
+    "_id": "O0062",
+    "customerId": "C037",
+    "orderDate": {
+      "$date": "2023-12-05T12:53:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P012",
+        "qty": 2,
+        "unitPrice": 42
+      }
+    ],
+    "total": 84
+  },
+  {
+    "_id": "O0063",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2023-08-24T13:17:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P006",
+        "qty": 2,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P022",
+        "qty": 1,
+        "unitPrice": 89
+      }
+    ],
+    "total": 187
+  },
+  {
+    "_id": "O0064",
+    "customerId": "C011",
+    "orderDate": {
+      "$date": "2023-04-16T12:57:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P005",
+        "qty": 3,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P012",
+        "qty": 3,
+        "unitPrice": 42
+      },
+      {
+        "productId": "P001",
+        "qty": 3,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P031",
+        "qty": 3,
+        "unitPrice": 349
+      }
+    ],
+    "total": 4257
+  },
+  {
+    "_id": "O0065",
+    "customerId": "C025",
+    "orderDate": {
+      "$date": "2023-10-27T18:11:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 2,
+        "unitPrice": 35
+      }
+    ],
+    "total": 70
+  },
+  {
+    "_id": "O0066",
+    "customerId": "C010",
+    "orderDate": {
+      "$date": "2023-08-28T17:54:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P032",
+        "qty": 2,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      }
+    ],
+    "total": 154
+  },
+  {
+    "_id": "O0067",
+    "customerId": "C032",
+    "orderDate": {
+      "$date": "2023-05-25T17:43:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P007",
+        "qty": 2,
+        "unitPrice": 39
+      }
+    ],
+    "total": 78
+  },
+  {
+    "_id": "O0068",
+    "customerId": "C025",
+    "orderDate": {
+      "$date": "2023-11-28T18:37:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 3,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P003",
+        "qty": 3,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P040",
+        "qty": 2,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P015",
+        "qty": 3,
+        "unitPrice": 24
+      }
+    ],
+    "total": 1034
+  },
+  {
+    "_id": "O0069",
+    "customerId": "C023",
+    "orderDate": {
+      "$date": "2023-07-08T17:40:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P030",
+        "qty": 1,
+        "unitPrice": 45
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0070",
+    "customerId": "C031",
+    "orderDate": {
+      "$date": "2023-01-06T11:34:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 3,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P012",
+        "qty": 3,
+        "unitPrice": 42
+      },
+      {
+        "productId": "P033",
+        "qty": 1,
+        "unitPrice": 15
+      },
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      }
+    ],
+    "total": 427
+  },
+  {
+    "_id": "O0071",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-04-14T17:45:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P005",
+        "qty": 2,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P011",
+        "qty": 2,
+        "unitPrice": 14
+      }
+    ],
+    "total": 486
+  },
+  {
+    "_id": "O0072",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-06-24T20:03:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P003",
+        "qty": 3,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P014",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P035",
+        "qty": 1,
+        "unitPrice": 129
+      }
+    ],
+    "total": 483
+  },
+  {
+    "_id": "O0073",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2023-12-06T14:51:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      },
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P032",
+        "qty": 2,
+        "unitPrice": 18
+      }
+    ],
+    "total": 376
+  },
+  {
+    "_id": "O0074",
+    "customerId": "C037",
+    "orderDate": {
+      "$date": "2023-10-18T15:25:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P030",
+        "qty": 1,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P034",
+        "qty": 2,
+        "unitPrice": 55
+      }
+    ],
+    "total": 155
+  },
+  {
+    "_id": "O0075",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2023-10-26T15:38:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P006",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P019",
+        "qty": 3,
+        "unitPrice": 199
+      }
+    ],
+    "total": 744
+  },
+  {
+    "_id": "O0076",
+    "customerId": "C025",
+    "orderDate": {
+      "$date": "2023-08-05T09:27:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 2,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P020",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P022",
+        "qty": 3,
+        "unitPrice": 89
+      }
+    ],
+    "total": 396
+  },
+  {
+    "_id": "O0077",
+    "customerId": "C016",
+    "orderDate": {
+      "$date": "2023-06-19T17:16:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P032",
+        "qty": 1,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P001",
+        "qty": 2,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P021",
+        "qty": 1,
+        "unitPrice": 25
+      },
+      {
+        "productId": "P018",
+        "qty": 2,
+        "unitPrice": 119
+      }
+    ],
+    "total": 1879
+  },
+  {
+    "_id": "O0078",
+    "customerId": "C035",
+    "orderDate": {
+      "$date": "2023-07-23T15:24:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 3,
+        "unitPrice": 35
+      }
+    ],
+    "total": 105
+  },
+  {
+    "_id": "O0079",
+    "customerId": "C009",
+    "orderDate": {
+      "$date": "2023-11-23T16:54:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P015",
+        "qty": 3,
+        "unitPrice": 24
+      }
+    ],
+    "total": 72
+  },
+  {
+    "_id": "O0080",
+    "customerId": "C015",
+    "orderDate": {
+      "$date": "2023-06-13T12:27:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 3,
+        "unitPrice": 599
+      }
+    ],
+    "total": 1797
+  },
+  {
+    "_id": "O0081",
+    "customerId": "C031",
+    "orderDate": {
+      "$date": "2023-05-12T19:10:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "card",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 3,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P007",
+        "qty": 3,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P002",
+        "qty": 1,
+        "unitPrice": 599
+      }
+    ],
+    "total": 953
+  },
+  {
+    "_id": "O0082",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-12-25T12:02:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 1,
+        "unitPrice": 21
+      }
+    ],
+    "total": 21
+  },
+  {
+    "_id": "O0083",
+    "customerId": "C020",
+    "orderDate": {
+      "$date": "2023-03-10T15:31:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 3,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P030",
+        "qty": 1,
+        "unitPrice": 45
+      }
+    ],
+    "total": 1842
+  },
+  {
+    "_id": "O0084",
+    "customerId": "C009",
+    "orderDate": {
+      "$date": "2023-02-23T09:12:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P004",
+        "qty": 2,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P009",
+        "qty": 2,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      }
+    ],
+    "total": 511
+  },
+  {
+    "_id": "O0085",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-12-10T15:38:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 1,
+        "unitPrice": 45
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0086",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2023-10-08T10:14:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      }
+    ],
+    "total": 79
+  },
+  {
+    "_id": "O0087",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-01-05T14:25:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 2,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P025",
+        "qty": 3,
+        "unitPrice": 84
+      }
+    ],
+    "total": 390
+  },
+  {
+    "_id": "O0088",
+    "customerId": "C002",
+    "orderDate": {
+      "$date": "2023-05-02T11:26:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P005",
+        "qty": 2,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P012",
+        "qty": 1,
+        "unitPrice": 42
+      }
+    ],
+    "total": 500
+  },
+  {
+    "_id": "O0089",
+    "customerId": "C023",
+    "orderDate": {
+      "$date": "2023-06-10T12:25:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P015",
+        "qty": 1,
+        "unitPrice": 24
+      }
+    ],
+    "total": 24
+  },
+  {
+    "_id": "O0090",
+    "customerId": "C008",
+    "orderDate": {
+      "$date": "2023-01-23T18:14:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 3,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P025",
+        "qty": 1,
+        "unitPrice": 84
+      }
+    ],
+    "total": 147
+  },
+  {
+    "_id": "O0091",
+    "customerId": "C017",
+    "orderDate": {
+      "$date": "2023-06-07T10:37:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 1,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      }
+    ],
+    "total": 1546
+  },
+  {
+    "_id": "O0092",
+    "customerId": "C009",
+    "orderDate": {
+      "$date": "2023-06-04T15:29:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 1,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P001",
+        "qty": 2,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P016",
+        "qty": 1,
+        "unitPrice": 19
+      }
+    ],
+    "total": 2250
+  },
+  {
+    "_id": "O0093",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2023-07-04T14:18:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      }
+    ],
+    "total": 44
+  },
+  {
+    "_id": "O0094",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-01-24T09:15:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P024",
+        "qty": 3,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P039",
+        "qty": 2,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P021",
+        "qty": 2,
+        "unitPrice": 25
+      }
+    ],
+    "total": 269
+  },
+  {
+    "_id": "O0095",
+    "customerId": "C031",
+    "orderDate": {
+      "$date": "2023-08-25T20:31:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P017",
+        "qty": 3,
+        "unitPrice": 34
+      },
+      {
+        "productId": "P011",
+        "qty": 3,
+        "unitPrice": 14
+      }
+    ],
+    "total": 144
+  },
+  {
+    "_id": "O0096",
+    "customerId": "C026",
+    "orderDate": {
+      "$date": "2023-08-26T11:54:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P018",
+        "qty": 3,
+        "unitPrice": 119
+      }
+    ],
+    "total": 357
+  },
+  {
+    "_id": "O0097",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2023-07-25T10:32:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P013",
+        "qty": 3,
+        "unitPrice": 38
+      },
+      {
+        "productId": "P025",
+        "qty": 1,
+        "unitPrice": 84
+      }
+    ],
+    "total": 198
+  },
+  {
+    "_id": "O0098",
+    "customerId": "C026",
+    "orderDate": {
+      "$date": "2023-04-21T14:58:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P031",
+        "qty": 1,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P006",
+        "qty": 2,
+        "unitPrice": 49
+      }
+    ],
+    "total": 447
+  },
+  {
+    "_id": "O0099",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-11-21T15:27:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P009",
+        "qty": 2,
+        "unitPrice": 149
+      }
+    ],
+    "total": 433
+  },
+  {
+    "_id": "O0100",
+    "customerId": "C037",
+    "orderDate": {
+      "$date": "2023-09-21T08:22:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P021",
+        "qty": 2,
+        "unitPrice": 25
+      },
+      {
+        "productId": "P029",
+        "qty": 2,
+        "unitPrice": 27
+      }
+    ],
+    "total": 104
+  },
+  {
+    "_id": "O0101",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-04-13T13:51:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P013",
+        "qty": 3,
+        "unitPrice": 38
+      },
+      {
+        "productId": "P005",
+        "qty": 3,
+        "unitPrice": 229
+      }
+    ],
+    "total": 1999
+  },
+  {
+    "_id": "O0102",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2023-05-23T19:54:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 1,
+        "unitPrice": 35
+      },
+      {
+        "productId": "P004",
+        "qty": 2,
+        "unitPrice": 79
+      }
+    ],
+    "total": 193
+  },
+  {
+    "_id": "O0103",
+    "customerId": "C010",
+    "orderDate": {
+      "$date": "2023-08-25T17:19:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      }
+    ],
+    "total": 118
+  },
+  {
+    "_id": "O0104",
+    "customerId": "C019",
+    "orderDate": {
+      "$date": "2023-03-25T19:34:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P015",
+        "qty": 2,
+        "unitPrice": 24
+      },
+      {
+        "productId": "P017",
+        "qty": 2,
+        "unitPrice": 34
+      },
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P004",
+        "qty": 3,
+        "unitPrice": 79
+      }
+    ],
+    "total": 500
+  },
+  {
+    "_id": "O0105",
+    "customerId": "C034",
+    "orderDate": {
+      "$date": "2023-02-02T18:33:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 1,
+        "unitPrice": 45
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0106",
+    "customerId": "C016",
+    "orderDate": {
+      "$date": "2023-05-12T11:17:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P006",
+        "qty": 1,
+        "unitPrice": 49
+      }
+    ],
+    "total": 49
+  },
+  {
+    "_id": "O0107",
+    "customerId": "C027",
+    "orderDate": {
+      "$date": "2023-12-16T10:02:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P028",
+        "qty": 2,
+        "unitPrice": 22
+      }
+    ],
+    "total": 44
+  },
+  {
+    "_id": "O0108",
+    "customerId": "C039",
+    "orderDate": {
+      "$date": "2023-03-06T17:46:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      }
+    ],
+    "total": 79
+  },
+  {
+    "_id": "O0109",
+    "customerId": "C017",
+    "orderDate": {
+      "$date": "2023-08-05T08:32:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P007",
+        "qty": 1,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P026",
+        "qty": 1,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P011",
+        "qty": 2,
+        "unitPrice": 14
+      }
+    ],
+    "total": 176
+  },
+  {
+    "_id": "O0110",
+    "customerId": "C035",
+    "orderDate": {
+      "$date": "2023-07-25T18:26:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 2,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P030",
+        "qty": 1,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P014",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P015",
+        "qty": 3,
+        "unitPrice": 24
+      }
+    ],
+    "total": 246
+  },
+  {
+    "_id": "O0111",
+    "customerId": "C017",
+    "orderDate": {
+      "$date": "2023-06-22T16:24:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P007",
+        "qty": 2,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P020",
+        "qty": 3,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P008",
+        "qty": 2,
+        "unitPrice": 35
+      },
+      {
+        "productId": "P032",
+        "qty": 1,
+        "unitPrice": 18
+      }
+    ],
+    "total": 253
+  },
+  {
+    "_id": "O0112",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2023-08-05T18:17:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P012",
+        "qty": 2,
+        "unitPrice": 42
+      },
+      {
+        "productId": "P003",
+        "qty": 3,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P019",
+        "qty": 1,
+        "unitPrice": 199
+      }
+    ],
+    "total": 550
+  },
+  {
+    "_id": "O0113",
+    "customerId": "C038",
+    "orderDate": {
+      "$date": "2023-11-19T10:57:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P026",
+        "qty": 2,
+        "unitPrice": 109
+      }
+    ],
+    "total": 218
+  },
+  {
+    "_id": "O0114",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-04-12T18:17:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P034",
+        "qty": 2,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P039",
+        "qty": 2,
+        "unitPrice": 21
+      }
+    ],
+    "total": 152
+  },
+  {
+    "_id": "O0115",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-11-21T10:52:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 1,
+        "unitPrice": 45
+      }
+    ],
+    "total": 45
+  },
+  {
+    "_id": "O0116",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-05-15T08:26:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P013",
+        "qty": 1,
+        "unitPrice": 38
+      },
+      {
+        "productId": "P014",
+        "qty": 1,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P006",
+        "qty": 2,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P035",
+        "qty": 1,
+        "unitPrice": 129
+      }
+    ],
+    "total": 294
+  },
+  {
+    "_id": "O0117",
+    "customerId": "C039",
+    "orderDate": {
+      "$date": "2023-11-06T13:05:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P035",
+        "qty": 1,
+        "unitPrice": 129
+      }
+    ],
+    "total": 129
+  },
+  {
+    "_id": "O0118",
+    "customerId": "C036",
+    "orderDate": {
+      "$date": "2023-10-08T17:12:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P038",
+        "qty": 3,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P018",
+        "qty": 2,
+        "unitPrice": 119
+      }
+    ],
+    "total": 503
+  },
+  {
+    "_id": "O0119",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-04-01T16:12:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P016",
+        "qty": 1,
+        "unitPrice": 19
+      },
+      {
+        "productId": "P020",
+        "qty": 3,
+        "unitPrice": 29
+      }
+    ],
+    "total": 106
+  },
+  {
+    "_id": "O0120",
+    "customerId": "C017",
+    "orderDate": {
+      "$date": "2023-02-08T18:16:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P036",
+        "qty": 3,
+        "unitPrice": 45
+      }
+    ],
+    "total": 313
+  },
+  {
+    "_id": "O0121",
+    "customerId": "C035",
+    "orderDate": {
+      "$date": "2023-08-11T11:59:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P026",
+        "qty": 3,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P040",
+        "qty": 1,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P033",
+        "qty": 1,
+        "unitPrice": 15
+      },
+      {
+        "productId": "P004",
+        "qty": 3,
+        "unitPrice": 79
+      }
+    ],
+    "total": 628
+  },
+  {
+    "_id": "O0122",
+    "customerId": "C014",
+    "orderDate": {
+      "$date": "2023-08-04T14:54:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 3,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P004",
+        "qty": 3,
+        "unitPrice": 79
+      }
+    ],
+    "total": 474
+  },
+  {
+    "_id": "O0123",
+    "customerId": "C029",
+    "orderDate": {
+      "$date": "2023-07-09T10:17:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P037",
+        "qty": 1,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P001",
+        "qty": 3,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      },
+      {
+        "productId": "P005",
+        "qty": 3,
+        "unitPrice": 229
+      }
+    ],
+    "total": 3312
+  },
+  {
+    "_id": "O0124",
+    "customerId": "C030",
+    "orderDate": {
+      "$date": "2023-11-26T19:06:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P017",
+        "qty": 1,
+        "unitPrice": 34
+      },
+      {
+        "productId": "P032",
+        "qty": 1,
+        "unitPrice": 18
+      },
+      {
+        "productId": "P011",
+        "qty": 1,
+        "unitPrice": 14
+      }
+    ],
+    "total": 66
+  },
+  {
+    "_id": "O0125",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-09-13T12:50:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P023",
+        "qty": 2,
+        "unitPrice": 99
+      }
+    ],
+    "total": 198
+  },
+  {
+    "_id": "O0126",
+    "customerId": "C012",
+    "orderDate": {
+      "$date": "2023-11-07T16:19:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P012",
+        "qty": 3,
+        "unitPrice": 42
+      },
+      {
+        "productId": "P016",
+        "qty": 3,
+        "unitPrice": 19
+      }
+    ],
+    "total": 1381
+  },
+  {
+    "_id": "O0127",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2023-11-18T17:18:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Genova",
+    "items": [
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P005",
+        "qty": 3,
+        "unitPrice": 229
+      }
+    ],
+    "total": 834
+  },
+  {
+    "_id": "O0128",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-07-01T13:03:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P024",
+        "qty": 2,
+        "unitPrice": 59
+      },
+      {
+        "productId": "P020",
+        "qty": 1,
+        "unitPrice": 29
+      }
+    ],
+    "total": 147
+  },
+  {
+    "_id": "O0129",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2023-07-05T20:03:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P016",
+        "qty": 1,
+        "unitPrice": 19
+      },
+      {
+        "productId": "P001",
+        "qty": 1,
+        "unitPrice": 799
+      },
+      {
+        "productId": "P037",
+        "qty": 2,
+        "unitPrice": 79
+      }
+    ],
+    "total": 976
+  },
+  {
+    "_id": "O0130",
+    "customerId": "C011",
+    "orderDate": {
+      "$date": "2023-09-24T15:31:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P008",
+        "qty": 3,
+        "unitPrice": 35
+      }
+    ],
+    "total": 105
+  },
+  {
+    "_id": "O0131",
+    "customerId": "C038",
+    "orderDate": {
+      "$date": "2023-06-15T08:52:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P014",
+        "qty": 2,
+        "unitPrice": 29
+      },
+      {
+        "productId": "P028",
+        "qty": 1,
+        "unitPrice": 22
+      },
+      {
+        "productId": "P023",
+        "qty": 2,
+        "unitPrice": 99
+      },
+      {
+        "productId": "P018",
+        "qty": 1,
+        "unitPrice": 119
+      }
+    ],
+    "total": 397
+  },
+  {
+    "_id": "O0132",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2023-09-03T11:55:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P013",
+        "qty": 2,
+        "unitPrice": 38
+      },
+      {
+        "productId": "P028",
+        "qty": 1,
+        "unitPrice": 22
+      },
+      {
+        "productId": "P009",
+        "qty": 3,
+        "unitPrice": 149
+      }
+    ],
+    "total": 545
+  },
+  {
+    "_id": "O0133",
+    "customerId": "C023",
+    "orderDate": {
+      "$date": "2023-07-19T11:08:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      }
+    ],
+    "total": 135
+  },
+  {
+    "_id": "O0134",
+    "customerId": "C036",
+    "orderDate": {
+      "$date": "2023-01-14T15:13:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P026",
+        "qty": 3,
+        "unitPrice": 109
+      },
+      {
+        "productId": "P004",
+        "qty": 1,
+        "unitPrice": 79
+      },
+      {
+        "productId": "P031",
+        "qty": 1,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P033",
+        "qty": 3,
+        "unitPrice": 15
+      }
+    ],
+    "total": 800
+  },
+  {
+    "_id": "O0135",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2023-09-28T09:32:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "paypal",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P019",
+        "qty": 3,
+        "unitPrice": 199
+      },
+      {
+        "productId": "P003",
+        "qty": 1,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P031",
+        "qty": 2,
+        "unitPrice": 349
+      },
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      }
+    ],
+    "total": 1519
+  },
+  {
+    "_id": "O0136",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-12-07T19:22:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P030",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P002",
+        "qty": 3,
+        "unitPrice": 599
+      }
+    ],
+    "total": 1932
+  },
+  {
+    "_id": "O0137",
+    "customerId": "C022",
+    "orderDate": {
+      "$date": "2023-11-24T19:35:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P025",
+        "qty": 3,
+        "unitPrice": 84
+      },
+      {
+        "productId": "P005",
+        "qty": 2,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P003",
+        "qty": 3,
+        "unitPrice": 89
+      }
+    ],
+    "total": 977
+  },
+  {
+    "_id": "O0138",
+    "customerId": "C028",
+    "orderDate": {
+      "$date": "2023-05-25T10:41:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P027",
+        "qty": 1,
+        "unitPrice": 69
+      },
+      {
+        "productId": "P029",
+        "qty": 2,
+        "unitPrice": 27
+      }
+    ],
+    "total": 123
+  },
+  {
+    "_id": "O0139",
+    "customerId": "C026",
+    "orderDate": {
+      "$date": "2023-10-19T15:47:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P018",
+        "qty": 3,
+        "unitPrice": 119
+      }
+    ],
+    "total": 357
+  },
+  {
+    "_id": "O0140",
+    "customerId": "C018",
+    "orderDate": {
+      "$date": "2023-05-18T14:53:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P029",
+        "qty": 2,
+        "unitPrice": 27
+      },
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P040",
+        "qty": 1,
+        "unitPrice": 49
+      }
+    ],
+    "total": 281
+  },
+  {
+    "_id": "O0141",
+    "customerId": "C025",
+    "orderDate": {
+      "$date": "2023-08-03T08:26:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "card",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P010",
+        "qty": 1,
+        "unitPrice": 329
+      },
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P017",
+        "qty": 2,
+        "unitPrice": 34
+      },
+      {
+        "productId": "P018",
+        "qty": 3,
+        "unitPrice": 119
+      }
+    ],
+    "total": 788
+  },
+  {
+    "_id": "O0142",
+    "customerId": "C033",
+    "orderDate": {
+      "$date": "2023-01-23T16:06:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "card",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P013",
+        "qty": 3,
+        "unitPrice": 38
+      }
+    ],
+    "total": 114
+  },
+  {
+    "_id": "O0143",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2023-06-01T13:44:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "paypal",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P039",
+        "qty": 1,
+        "unitPrice": 21
+      },
+      {
+        "productId": "P034",
+        "qty": 1,
+        "unitPrice": 55
+      },
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P005",
+        "qty": 1,
+        "unitPrice": 229
+      }
+    ],
+    "total": 483
+  },
+  {
+    "_id": "O0144",
+    "customerId": "C039",
+    "orderDate": {
+      "$date": "2023-01-26T13:06:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Napoli",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      },
+      {
+        "productId": "P012",
+        "qty": 2,
+        "unitPrice": 42
+      }
+    ],
+    "total": 1282
+  },
+  {
+    "_id": "O0145",
+    "customerId": "C008",
+    "orderDate": {
+      "$date": "2023-06-19T18:06:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "paypal",
+    "shippingCity": "Milano",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 2,
+        "unitPrice": 45
+      }
+    ],
+    "total": 90
+  },
+  {
+    "_id": "O0146",
+    "customerId": "C012",
+    "orderDate": {
+      "$date": "2023-09-22T13:51:00.000Z"
+    },
+    "status": "cancelled",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Firenze",
+    "items": [
+      {
+        "productId": "P002",
+        "qty": 2,
+        "unitPrice": 599
+      }
+    ],
+    "total": 1198
+  },
+  {
+    "_id": "O0147",
+    "customerId": "C026",
+    "orderDate": {
+      "$date": "2023-08-11T13:17:00.000Z"
+    },
+    "status": "shipped",
+    "paymentMethod": "card",
+    "shippingCity": "Palermo",
+    "items": [
+      {
+        "productId": "P005",
+        "qty": 1,
+        "unitPrice": 229
+      },
+      {
+        "productId": "P003",
+        "qty": 2,
+        "unitPrice": 89
+      },
+      {
+        "productId": "P040",
+        "qty": 3,
+        "unitPrice": 49
+      },
+      {
+        "productId": "P009",
+        "qty": 1,
+        "unitPrice": 149
+      }
+    ],
+    "total": 703
+  },
+  {
+    "_id": "O0148",
+    "customerId": "C010",
+    "orderDate": {
+      "$date": "2023-01-08T20:05:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Torino",
+    "items": [
+      {
+        "productId": "P017",
+        "qty": 2,
+        "unitPrice": 34
+      }
+    ],
+    "total": 68
+  },
+  {
+    "_id": "O0149",
+    "customerId": "C013",
+    "orderDate": {
+      "$date": "2023-03-10T11:24:00.000Z"
+    },
+    "status": "pending",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Roma",
+    "items": [
+      {
+        "productId": "P036",
+        "qty": 3,
+        "unitPrice": 45
+      },
+      {
+        "productId": "P014",
+        "qty": 2,
+        "unitPrice": 29
+      }
+    ],
+    "total": 193
+  },
+  {
+    "_id": "O0150",
+    "customerId": "C040",
+    "orderDate": {
+      "$date": "2023-08-10T11:25:00.000Z"
+    },
+    "status": "delivered",
+    "paymentMethod": "bank_transfer",
+    "shippingCity": "Bologna",
+    "items": [
+      {
+        "productId": "P038",
+        "qty": 2,
+        "unitPrice": 17
+      },
+      {
+        "productId": "P007",
+        "qty": 1,
+        "unitPrice": 39
+      },
+      {
+        "productId": "P025",
+        "qty": 1,
+        "unitPrice": 84
+      }
+    ],
+    "total": 157
+  }
+]

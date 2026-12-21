@@ -1,0 +1,431 @@
+[
+  {
+    "_id": "P001",
+    "name": "Laptop 14",
+    "category": "elettronica",
+    "price": 799,
+    "stock": 72,
+    "rating": 4.7,
+    "tags": []
+  },
+  {
+    "_id": "P002",
+    "name": "Smartphone X",
+    "category": "elettronica",
+    "price": 599,
+    "stock": 7,
+    "rating": 5,
+    "tags": [
+      "novità"
+    ]
+  },
+  {
+    "_id": "P003",
+    "name": "Cuffie Wireless",
+    "category": "elettronica",
+    "price": 89,
+    "stock": 10,
+    "rating": 4.7,
+    "tags": [
+      "offerta",
+      "premium"
+    ]
+  },
+  {
+    "_id": "P004",
+    "name": "Tastiera Meccanica",
+    "category": "elettronica",
+    "price": 79,
+    "stock": 12,
+    "rating": 4,
+    "tags": [
+      "bestseller",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P005",
+    "name": "Monitor 27",
+    "category": "elettronica",
+    "price": 229,
+    "stock": 17,
+    "rating": 4.4,
+    "tags": [
+      "eco"
+    ]
+  },
+  {
+    "_id": "P006",
+    "name": "Webcam HD",
+    "category": "elettronica",
+    "price": 49,
+    "stock": 18,
+    "rating": 3.6,
+    "tags": []
+  },
+  {
+    "_id": "P007",
+    "name": "Mouse Ergonomico",
+    "category": "elettronica",
+    "price": 39,
+    "stock": 110,
+    "rating": 4.8,
+    "tags": [
+      "bestseller",
+      "novità"
+    ]
+  },
+  {
+    "_id": "P008",
+    "name": "Powerbank 20000",
+    "category": "elettronica",
+    "price": 35,
+    "stock": 98,
+    "rating": 3.6,
+    "tags": []
+  },
+  {
+    "_id": "P009",
+    "name": "Smartwatch",
+    "category": "elettronica",
+    "price": 149,
+    "stock": 113,
+    "rating": 3.9,
+    "tags": [
+      "premium",
+      "novità",
+      "eco"
+    ]
+  },
+  {
+    "_id": "P010",
+    "name": "Tablet 10",
+    "category": "elettronica",
+    "price": 329,
+    "stock": 83,
+    "rating": 4.9,
+    "tags": [
+      "eco",
+      "bestseller"
+    ]
+  },
+  {
+    "_id": "P011",
+    "name": "Romanzo Giallo",
+    "category": "libri",
+    "price": 14,
+    "stock": 10,
+    "rating": 4.3,
+    "tags": [
+      "bestseller",
+      "novità"
+    ]
+  },
+  {
+    "_id": "P012",
+    "name": "Manuale NoSQL",
+    "category": "libri",
+    "price": 42,
+    "stock": 69,
+    "rating": 4,
+    "tags": [
+      "premium",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P013",
+    "name": "Guida TypeScript",
+    "category": "libri",
+    "price": 38,
+    "stock": 96,
+    "rating": 4.5,
+    "tags": [
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P014",
+    "name": "Atlante Mondiale",
+    "category": "libri",
+    "price": 29,
+    "stock": 118,
+    "rating": 4.9,
+    "tags": [
+      "bestseller"
+    ]
+  },
+  {
+    "_id": "P015",
+    "name": "Libro di Cucina",
+    "category": "libri",
+    "price": 24,
+    "stock": 52,
+    "rating": 3.1,
+    "tags": []
+  },
+  {
+    "_id": "P016",
+    "name": "Fumetto Deluxe",
+    "category": "libri",
+    "price": 19,
+    "stock": 50,
+    "rating": 4.2,
+    "tags": [
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P017",
+    "name": "Lampada da Tavolo",
+    "category": "casa",
+    "price": 34,
+    "stock": 53,
+    "rating": 3.2,
+    "tags": [
+      "premium",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P018",
+    "name": "Set Pentole",
+    "category": "casa",
+    "price": 119,
+    "stock": 90,
+    "rating": 3.4,
+    "tags": [
+      "premium"
+    ]
+  },
+  {
+    "_id": "P019",
+    "name": "Aspirapolvere",
+    "category": "casa",
+    "price": 199,
+    "stock": 58,
+    "rating": 4.9,
+    "tags": [
+      "bestseller",
+      "novità"
+    ]
+  },
+  {
+    "_id": "P020",
+    "name": "Bollitore",
+    "category": "casa",
+    "price": 29,
+    "stock": 78,
+    "rating": 3.6,
+    "tags": []
+  },
+  {
+    "_id": "P021",
+    "name": "Cuscino Memory",
+    "category": "casa",
+    "price": 25,
+    "stock": 83,
+    "rating": 4.5,
+    "tags": [
+      "bestseller",
+      "eco"
+    ]
+  },
+  {
+    "_id": "P022",
+    "name": "Tappeto Salotto",
+    "category": "casa",
+    "price": 89,
+    "stock": 104,
+    "rating": 3.2,
+    "tags": []
+  },
+  {
+    "_id": "P023",
+    "name": "Macchina Caffè",
+    "category": "casa",
+    "price": 99,
+    "stock": 0,
+    "rating": 4.5,
+    "tags": []
+  },
+  {
+    "_id": "P024",
+    "name": "Frullatore",
+    "category": "casa",
+    "price": 59,
+    "stock": 63,
+    "rating": 4.4,
+    "tags": []
+  },
+  {
+    "_id": "P025",
+    "name": "Racchetta Tennis",
+    "category": "sport",
+    "price": 84,
+    "stock": 51,
+    "rating": 4.2,
+    "tags": [
+      "novità",
+      "premium",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P026",
+    "name": "Scarpe Running",
+    "category": "sport",
+    "price": 109,
+    "stock": 54,
+    "rating": 3.1,
+    "tags": []
+  },
+  {
+    "_id": "P027",
+    "name": "Zaino Trekking",
+    "category": "sport",
+    "price": 69,
+    "stock": 104,
+    "rating": 3.3,
+    "tags": [
+      "novità",
+      "premium"
+    ]
+  },
+  {
+    "_id": "P028",
+    "name": "Tappetino Yoga",
+    "category": "sport",
+    "price": 22,
+    "stock": 104,
+    "rating": 3.9,
+    "tags": []
+  },
+  {
+    "_id": "P029",
+    "name": "Pallone Calcio",
+    "category": "sport",
+    "price": 27,
+    "stock": 68,
+    "rating": 3.8,
+    "tags": [
+      "novità"
+    ]
+  },
+  {
+    "_id": "P030",
+    "name": "Manubri 10kg",
+    "category": "sport",
+    "price": 45,
+    "stock": 4,
+    "rating": 3.5,
+    "tags": [
+      "bestseller",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P031",
+    "name": "Bicicletta City",
+    "category": "sport",
+    "price": 349,
+    "stock": 49,
+    "rating": 4.3,
+    "tags": [
+      "novità",
+      "bestseller",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P032",
+    "name": "Borraccia Termica",
+    "category": "sport",
+    "price": 18,
+    "stock": 108,
+    "rating": 4.1,
+    "tags": [
+      "novità"
+    ]
+  },
+  {
+    "_id": "P033",
+    "name": "T-shirt Cotone",
+    "category": "abbigliamento",
+    "price": 15,
+    "stock": 12,
+    "rating": 4.1,
+    "tags": []
+  },
+  {
+    "_id": "P034",
+    "name": "Jeans Slim",
+    "category": "abbigliamento",
+    "price": 55,
+    "stock": 95,
+    "rating": 3.1,
+    "tags": []
+  },
+  {
+    "_id": "P035",
+    "name": "Giacca Invernale",
+    "category": "abbigliamento",
+    "price": 129,
+    "stock": 93,
+    "rating": 3.1,
+    "tags": [
+      "novità",
+      "offerta"
+    ]
+  },
+  {
+    "_id": "P036",
+    "name": "Felpa",
+    "category": "abbigliamento",
+    "price": 45,
+    "stock": 4,
+    "rating": 4.6,
+    "tags": []
+  },
+  {
+    "_id": "P037",
+    "name": "Sneakers",
+    "category": "abbigliamento",
+    "price": 79,
+    "stock": 5,
+    "rating": 4,
+    "tags": [
+      "novità"
+    ]
+  },
+  {
+    "_id": "P038",
+    "name": "Cappello Lana",
+    "category": "abbigliamento",
+    "price": 17,
+    "stock": 56,
+    "rating": 4.7,
+    "tags": [
+      "premium",
+      "eco"
+    ]
+  },
+  {
+    "_id": "P039",
+    "name": "Sciarpa",
+    "category": "abbigliamento",
+    "price": 21,
+    "stock": 62,
+    "rating": 3.6,
+    "tags": []
+  },
+  {
+    "_id": "P040",
+    "name": "Zaino Urbano",
+    "category": "abbigliamento",
+    "price": 49,
+    "stock": 3,
+    "rating": 3.5,
+    "tags": []
+  }
+]
